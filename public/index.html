@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Secure Chart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/chart.umd.min.js"></script>
+</head>
+<body>
+  <canvas id="myChart" width="400" height="200"></canvas>
+
+  <!-- Simple Chat UI -->
+  <div style="margin-top:30px;">
+    <h3>Chat</h3>
+    <ul id="messages" style="height:150px;overflow-y:auto;border:1px solid #ccc;padding:10px;"></ul>
+    <form id="chat-form" autocomplete="off">
+      <input id="m" autocomplete="off" placeholder="Type a message..." style="width:70%;" />
+      <button>Send</button>
+    </form>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/chat.js"></script>
+</body>
+</html>
